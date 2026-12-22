@@ -1,6 +1,6 @@
 # Hi, I'm Henrique Correia 👋
 
-**Software Developer · Backend · Python · AI · Mobile** — Electrical and Computer Engineer (ISEP) · MSc student in Autonomous Systems
+**Software Developer · Backend · Python · AI · Mobile** - Electrical and Computer Engineer (ISEP) · MSc student in Autonomous Systems
 
 I build complete products, from the database and the APIs to the app in the user's hands, and I ship them to production.
 
@@ -12,10 +12,10 @@ I build complete products, from the database and the APIs to the app in the user
 
 | | Area | Where to see it |
 |---|---|---|
-| ⚙️ | **Backend** — REST APIs, PostgreSQL, authentication, payments, sync | [Vetra](https://github.com/henrique-correia-it/vetra-overview) · [TopTop](https://github.com/henrique-correia-it/toptop) · [FactCheck](https://github.com/henrique-correia-it/factcheck) |
-| 🐍 | **Python** — FastAPI, Flask, asyncio, data processing and automation | [FactCheck](https://github.com/henrique-correia-it/factcheck) |
-| 🤖 | **AI** — LLM pipelines, RAG, prompt engineering, on-device ML | [FactCheck](https://github.com/henrique-correia-it/factcheck) · [GymOS](https://github.com/henrique-correia-it/gym_os) |
-| 📱 | **Mobile** — Flutter apps in production, native Android and Wear OS | [Vetra](https://github.com/henrique-correia-it/vetra-overview) · [GymOS](https://github.com/henrique-correia-it/gym_os) · [CycleTracker](https://github.com/henrique-correia-it/CycleTracker) |
+| ⚙️ | **Backend** - REST APIs, PostgreSQL, authentication, payments, sync | [Vetra](https://github.com/henrique-correia-it/vetra-overview) · [TopTop](https://github.com/henrique-correia-it/toptop) · [FactCheck](https://github.com/henrique-correia-it/factcheck) |
+| 🐍 | **Python** - FastAPI, Flask, asyncio, data processing and automation | [FactCheck](https://github.com/henrique-correia-it/factcheck) |
+| 🤖 | **AI** - LLM pipelines, RAG, prompt engineering, on-device ML | [FactCheck](https://github.com/henrique-correia-it/factcheck) · [GymOS](https://github.com/henrique-correia-it/gym_os) |
+| 📱 | **Mobile** - Flutter apps in production, native Android and Wear OS | [Vetra](https://github.com/henrique-correia-it/vetra-overview) · [GymOS](https://github.com/henrique-correia-it/gym_os) · [CycleTracker](https://github.com/henrique-correia-it/CycleTracker) |
 
 ## 🚀 Featured projects
 
